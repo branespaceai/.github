@@ -47,6 +47,8 @@ A plugin can be a model provider, a Gmail connector, a CRM or a video editor. It
 
 Software becomes a set of connected building blocks, with AI built into how they work together.
 
+Codex, Claude Code, OpenCode or Antigravity and others can code any software. But coding a software and running it in a team or production enterprise **are two completely different things**. Branespace makes sure, that any part of the software can be delivered as a module, and when installed, it's automatically part of the larger system and fully connected to the AI stack. In both, personal or enterprise and organizational environments.
+
 ## Your stack can change. Your space stays connected.
 
 - **Choose your intelligence.** Configure models, agents, memory and tools in saved profiles, then switch between them while keeping your conversations and artifacts in the same workspace.
