@@ -17,21 +17,20 @@
 </p>
 
 <p align="center">
-  <a href="https://branespace.ai/media/branespace-erp-3d-showcase.mp4">
+  <a href="https://branespace.ai/media/branespace-hero.mp4">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 900px)" srcset="./assets/hero-phone-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.webp">
-      <source media="(max-width: 900px)" srcset="./assets/hero-phone.webp">
-      <img src="./assets/hero.webp" alt="Watch the video: someone asks whether part 121EG01Y02, a windshield wiper blade, is in stock. The agent answers from Simple ERP and shows the part as a 3D model. The stock record opens in the ERP itself. Then the workspace shows the 3D model next to the ERP results, and the model is turned around." width="838">
+      <source media="(prefers-reduced-motion: reduce)" srcset="./assets/branespace-hero-poster.png">
+      <source media="(max-width: 900px)" srcset="./assets/branespace-hero-phone.webp">
+      <img src="./assets/branespace-hero.webp" alt="Watch the teaser: a 3D scene and CRM charts stand next to a conversation with the agent. In the video editor, one prompt splits a video into short clips, which are then moved by hand. Then the conversations appear as a 3D map, with lines between messages and records." width="838">
     </picture>
   </a>
   <br>
-  Demo data in Simple ERP, an example app. The waits are cut, approvals aren't shown, and the messages are edited. The agent drew the 3D model from a text description, so it isn't the exact part. <a href="https://branespace.ai/media/branespace-erp-3d-showcase.mp4">Watch&nbsp;the&nbsp;video</a>
+  CRM charts, a 3D scene, video editing and a 3D map of your conversations, all in one&nbsp;workspace. <a href="https://branespace.ai/media/branespace-demo.mp4">Watch&nbsp;the&nbsp;full&nbsp;demo</a>
 </p>
 
 **Apps are plugins too.** They can share context with the agent, and you can still open each one and work in it directly.
 
-**AI will change enterprise software.** Coding agents can already write business apps. The harder part is running the apps in a company, with the right context, data and permissions. Branespace is built for that part. Version 0.1 is still for one person on one computer. A small team can try sharing Simple CRM or Simple ERP records in a Supabase database. See [what works for teams today](https://github.com/branespaceai/branespace#for-teams-and-companies) and our [enterprise services](https://branespace.ai/enterprise).
+**AI will change enterprise software.** Coding agents can already write business apps. The harder part is running the apps in a company, with the right context, data and permissions. Branespace is built for that part. In version 0.1, each person runs it on their own computer, and plugins can connect a whole team to the same data. See [what works for teams today](https://github.com/branespaceai/branespace#for-teams-and-companies) and our [enterprise services](https://branespace.ai/enterprise).
 
 ## Repositories
 
