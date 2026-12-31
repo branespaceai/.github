@@ -31,7 +31,7 @@
 
 **Apps are plugins too.** They can share context with the agent, and you can still open each one and work in it directly.
 
-**AI will change enterprise software.** Coding agents can already write business apps. The harder part is running the apps in a company, with the right context, data and permissions. Branespace is built for that part. Version 0.1 is still for one person on one computer. A small team can try sharing Simple CRM and Simple ERP records in a Supabase database. See [what works for teams today](https://github.com/branespaceai/branespace#for-teams-and-companies) and our [enterprise services](https://branespace.ai/enterprise).
+**AI will change enterprise software.** Coding agents can already write business apps. The harder part is running the apps in a company, with the right context, data and permissions. Branespace is built for that part. Version 0.1 is still for one person on one computer. A small team can try sharing Simple CRM or Simple ERP records in a Supabase database. See [what works for teams today](https://github.com/branespaceai/branespace#for-teams-and-companies) and our [enterprise services](https://branespace.ai/enterprise).
 
 ## Repositories
 
